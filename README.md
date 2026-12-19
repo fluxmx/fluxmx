@@ -1,7 +1,3 @@
-# fluxmx
-
-I build tools for visualizing Earth science data, monitoring Linux servers, and sharing access to team accounts.
-
 ## Featured projects
 
 ### [EarthReel](https://github.com/fluxmx/EarthReel)
