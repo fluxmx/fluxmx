@@ -1,18 +1,24 @@
 ## Featured projects
 
-### [EarthReel](https://github.com/fluxmx/EarthReel)
+### [Framintly](https://github.com/fluxmx/Framintly) · Photo culling
 
-Render temperature and velocity fields on a 3D globe. Export a PNG snapshot or a rotating globe video in MP4. Try the included ERA5 temperature dataset without downloading anything else.
+Review JPEG previews, compare shots side by side, and sort each pick with its matching RAW file. Check the destinations before moving a single file.
 
-### [usernload](https://github.com/fluxmx/usernload)
+[Download for Windows, macOS, or Linux](https://github.com/fluxmx/Framintly/releases) · Noncommercial use only
 
-Which user is using the most bandwidth? Track TCP traffic by Linux user in the terminal, watch live bandwidth graphs, and inspect individual connections.
+### [EarthReel](https://github.com/fluxmx/EarthReel) · Earth science visualization
 
-### [TickOTP](https://github.com/fluxmx/TickOTP)
+Map temperature and velocity fields on a 3D globe. Try the bundled ERA5 data to render a PNG snapshot or an MP4 of the rotating globe.
 
-Give teammates access to one shared account’s verification codes without distributing the TOTP secret. The dashboard runs on Cloudflare Workers.
+### [usernload](https://github.com/fluxmx/usernload) · Linux bandwidth monitor
+
+See which users are consuming the most TCP bandwidth. Follow live traffic graphs and inspect individual connections in the terminal.
+
+### [TickOTP](https://github.com/fluxmx/TickOTP) · Team verification codes
+
+Let teammates copy one-time codes for a shared account without giving them the TOTP secret. The dashboard runs on Cloudflare Workers.
 
 ## LaTeX templates
 
-- [Academic CV](https://github.com/fluxmx/CV-Academic-Template) — Start with a one-page example and edit the entries directly in LaTeX.
-- [Research manuscript](https://github.com/fluxmx/Manuscript_LaTeX_Template) — Write an English paper using the standard article class, pdfLaTeX, and BibTeX.
+- [**Academic CV**](https://github.com/fluxmx/CV-Academic-Template) — Customize a one-page CV using ordinary LaTeX paragraphs and XeLaTeX.
+- [**Research manuscript**](https://github.com/fluxmx/Manuscript_LaTeX_Template) — Draft a paper with the standard `article` class, pdfLaTeX, and BibTeX.
